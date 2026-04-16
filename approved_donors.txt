@@ -1,0 +1,14 @@
+Anish,A+,Dang,9056034166
+Anish,A+,Dang,9056034166
+Anish,A+,Dang,9056034166
+Ram,O-,Pokhara,9056034166
+Sita,B+,Pokhara,9866206000
+Sita,B+,Pokhara,9866206000
+Sita,B+,Pokhara,9866206000
+Ankit Jhatu,O+,Butwal,9866408763,20,55.0
+Ankit Jhatu,O+,Butwal,9866408763,20,55.0
+Anish Regmi,O+,Kathmandu,90564888893,20,55.0
+Anish Regmi,O+,Butwal,90564888893,55,55.0
+Anish Regmi,B-,Kathmandu,98589074950,54,66.0
+BLAH BLAH,O+,WHATEVRE,345435434,44,55.0
+Nandalal,B+,Sarlahi,9866353087,21,55.0
